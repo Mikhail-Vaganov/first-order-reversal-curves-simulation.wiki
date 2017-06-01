@@ -40,7 +40,7 @@ matter.draw_matter_representation(output_directory)
 ## FORC diagrams
 The PikeFORC class offers methods for simulating the FORC experiments along with calculating and plotting the FORC diagrams:
 ```python
-forc = PikeFORC(1.25,-0.5,0.5,matter,output_directory)
+forc = PikeFORC(1.25, -0.5, 0.5, matter, output_directory)
 forc.magnetization_forc()
 forc.calculate_forc_distribution()
 forc.draw_forc_diagram_hc_hu()
