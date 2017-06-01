@@ -17,7 +17,7 @@ Single domain ferromagnetic particles can be well described by the Stoner-Wohlfa
 sw = SwParticle(numpy.pi/6)
 sw.draw(directory_for_saving_the_plot)
 ``` 
-![Here might be representation plot of the SW particle](https://github.com/Mikhail-Vaganov/first-order-reversal-curves-simulation/Miscellaneous/img/sw_particle_pi_6.jpg)
+![Here might be representation plot of the SW particle](https://github.com/Mikhail-Vaganov/first-order-reversal-curves-simulation/blob/master/Miscellaneous/img/sw_particle_pi_6.jpg)
 
-#References
+# References
 1. C.R. Pike, A.R. Roberts, K.L. Verosub, JAP 85 (1999), 6660-6666
