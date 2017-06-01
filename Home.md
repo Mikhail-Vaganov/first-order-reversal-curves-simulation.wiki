@@ -2,7 +2,7 @@
 
 The project is developed as a tool which I use to test magnetization models during preparation of my PhD thesis.
 
-Shortly speaking, the FORC experiment can provide one with a greater amount of information upon magnetization of a sample in relation to an external magnetic field. The FORC diagrams, produced in accordance with the known algorithm [1] represent distribution of magnetic particles inside the sample over the magnetization switching fields and the fields representing shifts of hysteresis loops relative to the origin.
+Shortly speaking, the FORC experiment can provide one with a greater amount of information upon magnetization of a sample in relation to an external magnetic field. The FORC diagrams, produced in accordance with the standard algorithm [1] represent distribution of magnetic particles inside the sample over the magnetization switching fields and the fields representing shifts of hysteresis loops relative to the origin.
 
 ## Models of magnetic particles
 ### Hysteron
