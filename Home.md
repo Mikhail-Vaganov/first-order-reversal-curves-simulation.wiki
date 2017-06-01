@@ -46,5 +46,7 @@ forc.calculate_forc_distribution()
 forc.draw_forc_diagram_hc_hu()
 ``` 
 ![1000 SW particles magnetisation](https://github.com/Mikhail-Vaganov/first-order-reversal-curves-simulation/blob/master/Miscellaneous/img/1000_sw_particle_forc.png)
+
+The plotted FORC diagram is not very interesting, because our particles do not interact with each other and their switching fields vary between 1 and 0.5.
 # References
 1. C.R. Pike, A.R. Roberts, K.L. Verosub, JAP 85 (1999), 6660-6666
