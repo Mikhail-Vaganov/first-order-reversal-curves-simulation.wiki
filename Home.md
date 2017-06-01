@@ -21,5 +21,29 @@ sw.draw(directory_for_saving_the_plot)
 ``` 
 ![Here might be representation plot of the SW particle](https://github.com/Mikhail-Vaganov/first-order-reversal-curves-simulation/blob/master/Miscellaneous/img/sw_particle_pi_6.png)
 
+## Magnetic matters
+Samples being subjected to the FORC experiment are modelled by the SingleParticleMatter and ManyParticlesMatter classes. It is clear, that the former represents objects containing identical magnetic particles, the latter can simulate a sample containing different particle-instances of classes inherited from the MagneticParticle class.
+
+Here is an example of a sample containing the Stoner-Wohlfarth particles evenly distributed over the angle between anisotropy axis and the direction of the external magnetic field:
+```python
+particles_number = 1000
+psi = np.linspace(0,numpy.pi, particles_number)
+particles_number = 1001
+psi = np.linspace(0,np.pi, particles_number)
+
+particles = np.array([SwParticle(psi[i]) for i in range(particles_number)])
+matter = ManyParticlesMatter(particles)
+matter.draw_matter_representation(output_directory)
+``` 
+![1000 SW particles magnetisation](https://github.com/Mikhail-Vaganov/first-order-reversal-curves-simulation/blob/master/Miscellaneous/img/1000_sw_particle_matter.png)
+
+The PikeFORC class offers methods for simulating the FORC experiments along with calculating and plotting the FORC diagrams:
+```python
+forc = PikeFORC(1.25,-0.5,0.5,matter,output_directory)
+forc.magnetization_forc()
+forc.calculate_forc_distribution()
+forc.draw_forc_diagram_hc_hu()
+``` 
+![1000 SW particles magnetisation](https://github.com/Mikhail-Vaganov/first-order-reversal-curves-simulation/blob/master/Miscellaneous/img/1000_sw_particle_forc.png)
 # References
 1. C.R. Pike, A.R. Roberts, K.L. Verosub, JAP 85 (1999), 6660-6666
