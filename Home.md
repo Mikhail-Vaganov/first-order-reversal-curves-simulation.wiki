@@ -11,13 +11,15 @@ A particle possessing a rectangular hysteresis loop is called *hysteron*. Magnet
 h = Hysteron(2.0, -2.0)
 h.draw(directory_for_saving_the_plot)
 ``` 
+![Hysteron image:)](https://github.com/Mikhail-Vaganov/first-order-reversal-curves-simulation/blob/master/Miscellaneous/img/hysteron_2_2.png)
+
 ### Stoner-Wohlfarth model
 Single domain ferromagnetic particles can be well described by the Stoner-Wohlfarth model, where the magnetic moment of the particles tends to be directed along the easy-axis and also along the external magnetic moment. Such particles can be simulated by instances of the SwParticle class: 
 ```python
 sw = SwParticle(numpy.pi/6)
 sw.draw(directory_for_saving_the_plot)
 ``` 
-![Here might be representation plot of the SW particle](https://github.com/Mikhail-Vaganov/first-order-reversal-curves-simulation/blob/master/Miscellaneous/img/sw_particle_pi_6.jpg)
+![Here might be representation plot of the SW particle](https://github.com/Mikhail-Vaganov/first-order-reversal-curves-simulation/blob/master/Miscellaneous/img/sw_particle_pi_6.png)
 
 # References
 1. C.R. Pike, A.R. Roberts, K.L. Verosub, JAP 85 (1999), 6660-6666
