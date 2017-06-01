@@ -37,6 +37,7 @@ matter.draw_matter_representation(output_directory)
 ``` 
 ![1000 SW particles magnetisation](https://github.com/Mikhail-Vaganov/first-order-reversal-curves-simulation/blob/master/Miscellaneous/img/1000_sw_particle_matter.png)
 
+## FORC diagrams
 The PikeFORC class offers methods for simulating the FORC experiments along with calculating and plotting the FORC diagrams:
 ```python
 forc = PikeFORC(1.25,-0.5,0.5,matter,output_directory)
